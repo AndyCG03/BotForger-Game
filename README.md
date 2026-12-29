@@ -24,8 +24,6 @@
   <img alt="Versión" src="https://img.shields.io/badge/versión-0.4.0-5EE6D0?style=flat-square">
 </p>
 
----
-
 ## La historia
 
 <img src="assets/forgi-worried.png" align="right" width="120" alt="FORGI">
@@ -182,6 +180,12 @@ GitHub: [@AndyCG03](https://github.com/AndyCG03)
 
 <br clear="left">
 
+
+© 2026 Andy Clemente. Todos los derechos reservados.
+
 ---
 
-<p align="center"><sub>© 2026 Andy Clemente. Todos los derechos reservados.</sub></p>
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
